@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <title>Playing Card Shuffler</title>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container px-lg-5">
+            <a class="navbar-brand" href="#!">Playing Card Shuffler</a>
+            
+        </div>
+    </nav>
+    <!-- Optional JavaScript; choose one of the two! -->
+<header>
+  <p class="fs-7" style="margin-top: 50px; margin-left: 100px;">This form allows you to draw playing cards from randomly shuffled decks.</p>
+  <p class="fs-7" style="margin-left: 100px;">The randomness comes from atmospheric noise, which for many purposes is better than the pseudo-random number algorithms typically used in computer programs.</p>
+  <h3 style="margin-left: 100px; margin-bottom: 20px;">Step 1: Number of Cards</h3>
+  <p style="margin-left: 100px;">
+    Draw
+    <input id="cards" type="text" name="cards" value="1" size="2" maxlength="6">
+    card(s) from 
+    <select id="decks" name="decks" style="margin-top: 20px;">
+      <option value="1" selected="selected">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+      <option value="6">6</option>
+      <option value="7">7</option>
+      <option value="8">8</option>
+    </select>
+    shuffled deck(s)
+</p>
+<h3 style="margin-left: 100px; margin-top: 40px; margin-bottom: 30px;">Step 2: Deck Configuration</h3>
+<tbody><tr><td colspan="5"><p style="margin-top:0;margin-bottom:0; margin-left: 100px;">Which suits should be included?</p></td></tr>
+  <tr>
+    <td style="width: 20%;"><input id="spades"class="indented" type="checkbox" name="spades" checked="checked" style="margin-left: 100px;"> Spades (♠)</td>
+    <td style="width: 20%;"><input id="hearts" class="indented" type="checkbox" name="hearts" checked="checked" style="margin-left: 30px;"> Hearts (<span style="color:red">♥</span>)</td>
+    <td style="width: 20%;"><input id="diamonds" class="indented" type="checkbox" name="diamonds" checked="checked"style="margin-left: 30px;"> Diamonds (<span style="color:red">♦</span>)</td>
+    <td style="width: 20%;"><input id="clubs" class="indented" type="checkbox" name="clubs" checked="checked"style="margin-left: 30px;"> Clubs (♣)</td>
+  </tr>
+
+  <tr><td colspan="5"><p style="margin-top:.5em;margin-bottom:0;margin-left: 100px;">Which cards should be included?</p></td></tr>
+  <tr>
+    <td style="width: 20%;"><input id="aces" class="indented" type="checkbox" name="aces" checked="checked"style="margin-left: 100px;"> Aces </td>
+    <td style="width: 20%;"><input id="twos" class="indented" type="checkbox" name="twos" checked="checked"style="margin-left: 50px;"> Twos</td>
+    <td style="width: 20%;"><input id="threes" class="indented" type="checkbox" name="threes" checked="checked"style="margin-left: 50px;"> Threes</td>
+    <td style="width: 20%;"><input id="fours" class="indented" type="checkbox" name="fours" checked="checked"style="margin-left: 50px;"> Fours</td>
+    <td style="width: 20%;"><input id="fives" class="indented" type="checkbox" name="fives" checked="checked"style="margin-left: 50px;"> Fives</td>
+  </tr><br>
+  <tr>
+    <td style="width: 20%;"><input id="sixes" class="indented" type="checkbox" name="sixes" checked="checked"style="margin-left: 100px;"> Sixes</td>
+    <td style="width: 20%;"><input id="sevens" class="indented" type="checkbox" name="sevens" checked="checked"style="margin-left: 47px;"> Sevens</td>
+    <td style="width: 20%;"><input id="eights" class="indented" type="checkbox" name="eights" checked="checked"style="margin-left: 38px;"> Eights</td>
+    <td style="width: 20%;"><input id="nines" class="indented" type="checkbox" name="nines" checked="checked"style="margin-left: 54px;"> Nines</td>
+    <td style="width: 20%;"><input id="tens" class="indented" type="checkbox" name="tens" checked="checked"style="margin-left: 48px;"> Tens</td>
+  </tr><br>
+  <tr>
+    <td style="width: 20%;"><input id="jacks" class="indented" type="checkbox" name="jacks" checked="checked"style="margin-left: 100px;"> Jacks</td>
+    <td style="width: 20%;"><input id="queens" class="indented" type="checkbox" name="queens" checked="checked"style="margin-left: 46px;"> Queens</td>
+    <td style="width: 20%;"><input id="kings" class="indented" type="checkbox" name="kings" checked="on"style="margin-left: 33px;"> Kings</td>
+  </tr>
+
+  <tr><td colspan="5"><p style="margin-top:.5em;margin-bottom:0; margin-left: 100px; margin-top: 20px;">Do you want to include jokers?</p></td></tr>
+
+  <tr>
+    <td style="width: 20%;"><input id="black" class="indented" type="checkbox" name="bjoker"style="margin-left: 100px;"> Black Joker</td>
+    <td style="width: 20%;"><input id="red" class="indented" type="checkbox" name="rjoker"style="margin-left: 40px;"> Red Joker</td>
+  </tr>
+</tbody>
+<p><img style="margin-left: 1000px; margin-top: -200px;" height=300px width=300px src=".\Designer(1).jpeg"></p>
+<h3 style="margin-left: 100px; margin-top: -50px; margin-bottom: 40px;">Step 3: Go!</h3>
+<p style="margin-left: 100px;">Be patient!  It may take a little while to draw your cards...</p>
+<input type="submit" value="Draw Cards" style="margin-left: 100px;" onclick="laden()">
+<input type="reset" value="Reset Form" onclick="reset()">
+
+<p id="num" style="margin-left: 100px; margin-top: 20px;"></p>
+<p style="padding-bottom: 100px;"></p>
+</header>
+
+
+    <!-- Option 1: Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script>
+      function laden() {
+       // var geld=document.getElementById("cur").value;
+        //var number=document.getElementById("nummer").value;
+       
+
+        var xhttp = new XMLHttpRequest();
+        xhttp.onreadystatechange = function() {
+            if (this.readyState == 4 && this.status == 200) {
+                var parser = new DOMParser();
+                var doc = parser.parseFromString(this.responseText, 'text/html');
+                var diceImages = doc.querySelectorAll('img');
+                var diceContainer = document.getElementById("num");
+                diceContainer.innerHTML = ''; // vorherigen Inhalt löschen
+                 diceImages.forEach(function(img) {
+                    var clonedImg = document.createElement('img'); // Neues Bild-Element erstellen
+                    var altValue = parseInt(img.alt);
+                   clonedImg.src= "https://www.random.org/playing-cards/"+ img.src.replace(/^.*[\\\/]/, '');
+                 
+                   clonedImg.alt = img.alt; 
+                    diceContainer.appendChild(clonedImg);
+            })
+        };
+       
+      }
+       xhttp.open("GET",changePages(), true);
+        xhttp.send();
+    }
+      function reset() {
+        document.getElementById("num").innerHTML = '';
+      }
+
+      function changePages(){
+        var eins, zwei, drei, vier, fuenf, sechs, sieben, acht, neun, zehn,
+        elf, zwoelf, dreiz, vierz, fuenfz, sechsz, siebz, achtz, neunz;
+        var karten=document.getElementById("cards").value;
+        var deck=document.getElementById("decks").value;
+
+      
+      if(document.getElementById("spades").checked==true){
+        var eins="on";
+      } else {
+        var eins="off";
+      }
+      if(document.getElementById("hearts").checked){
+       var zwei="on";
+      } else {
+        var  zwei="off";
+      }
+      if(document.getElementById("diamonds").checked){
+        var drei="on";
+      } else{
+        var drei="off";
+      }
+      if(document.getElementById("clubs").checked){
+        var vier="on";
+      } else{
+        var  vier="off";
+      }
+      if(document.getElementById("aces").checked){
+        var fuenf="on";
+      } else {
+        var fuenf="off";
+      }
+      if(document.getElementById("twos").checked){
+        var sechs="on";
+      } else {
+        var sechs="off";
+      }
+      if(document.getElementById("threes").checked){
+        var sieben="on";
+      } else {
+        var sieben="off";
+      }
+      if(document.getElementById("fours").checked){
+        var acht="on";
+      } else {
+        var acht="off";
+      }
+      if(document.getElementById("fives").checked){
+        var neun="on";
+      } else{
+        var neun="off";
+      }
+      if(document.getElementById("sixes").checked){
+        var zehn="on";
+      } else{
+        var zehn="off";
+      }
+      if(document.getElementById("sevens").checked){
+        var elf="on";
+      } else{
+        var elf="off";
+      }
+      if(document.getElementById("eights").checked){
+        var zwoelf="on";
+      } else {
+        var zwoelf="off";
+      }
+      if(document.getElementById("nines").checked){
+        var  dreiz="on";
+      } else {
+        var dreiz="off";
+      }
+      if(document.getElementById("tens").checked){
+        var vierz="on";
+      } else {
+        var  vierz="off";
+      }
+      if(document.getElementById("jacks").checked){
+        var fuenfz="on";
+      } else {
+        var fuenfz="off";
+      }
+      if(document.getElementById("queens").checked){
+        var sechsz="on";
+      } else {
+        var sechsz="off";
+      }
+      if(document.getElementById("kings").checked){
+        var siebz="on";
+      } else {
+        var siebz="off";
+      }
+      if(document.getElementById("black").checked){
+        var  achtz="on";
+      } else {
+      var achtz="off";
+      }
+      if(document.getElementById("red").checked){
+        var neunz="on";
+      } else {
+        var neunz="off";
+      }
+      var url="https://www.random.org/playing-cards/?cards="+karten+"&decks="+deck+"&spades="+eins+"&hearts="+zwei+"&diamonds="+drei+"&clubs="+vier+"&aces="+fuenf+"&twos="+sechs+"&threes="+sieben+"&fours="+acht+"&fives="+neun+"&sixes="+zehn+"&sevens="+elf+"&eights="+zwoelf+"&nines="+dreiz+"&tens="+vierz+"&jacks="+fuenfz+"&queens="+sechsz+"&kings="+siebz+"&bjoker="+achtz+"&rjoker="+neunz+"&&remaining=on";
+
+
+      return url;
+      }
+      </script>
+    <!-- Option 2: Separate Popper and Bootstrap JS -->
+    <!--
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+    -->
+  </body>
+</html>
